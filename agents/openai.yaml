@@ -1,0 +1,4 @@
+interface:
+  display_name: "暴躁 AI · 开麦骂我"
+  short_description: "用中文写一段有反转、能接梗的暴躁 AI 吐槽，默认不翻私人旧账"
+  default_prompt: "用 $roast-me-zh 狠狠吐槽我，满嘴喷粪，不提私人细节，别讲道理，直接开骂。"
